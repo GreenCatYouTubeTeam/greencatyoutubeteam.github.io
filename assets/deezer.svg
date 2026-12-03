@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1452 13 39 39"><defs>
+<linearGradient id="paint0_linear_521_2583" x1="274.687" y1="9.08887" x2="257.288" y2="65.7808" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.788097" stop-color="#576E84"/>
+</linearGradient>
+<linearGradient id="paint1_linear_521_2583" x1="1608.43" y1="17.9483" x2="1582.3" y2="51.9229" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint2_linear_521_2583" x1="1603.48" y1="22.0587" x2="1581.65" y2="40.8474" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint3_linear_521_2583" x1="1672.62" y1="18.1571" x2="1644.65" y2="54.5379" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint4_linear_521_2583" x1="1672.62" y1="18.1571" x2="1644.65" y2="54.5379" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint5_linear_521_2583" x1="556.95" y1="24.3048" x2="531.845" y2="72.3251" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint6_linear_521_2583" x1="675.581" y1="24.3048" x2="648.659" y2="69.3644" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint7_linear_521_2583" x1="843.56" y1="24.3048" x2="824.454" y2="78.7439" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+</linearGradient>
+</defs>
+<path d="M1471.79 15C1481.15 15.0002 1488.74 22.5886 1488.74 31.9482C1488.74 41.3077 1481.15 48.8953 1471.79 48.8955C1462.43 48.8955 1454.84 41.3078 1454.84 31.9482C1454.84 22.5885 1462.43 15 1471.79 15ZM1471.79 16.4648C1463.24 16.4648 1456.31 23.397 1456.31 31.9482C1456.31 40.4993 1463.24 47.4307 1471.79 47.4307C1480.34 47.4304 1487.27 40.4991 1487.27 31.9482C1487.27 23.3972 1480.34 16.4651 1471.79 16.4648ZM1465.68 37.4502H1461.67V34.999L1465.68 34.998V37.4502ZM1470.52 34.998V37.4502H1466.51V34.999L1466.51 34.998H1470.52ZM1475.37 37.4502H1471.36V34.999L1475.37 34.998V37.4502ZM1480.21 34.998V37.4502H1476.21V34.999L1476.2 34.998H1480.21ZM1470.52 31.5869V34.0361H1466.51V31.5869H1470.52ZM1475.37 31.5869V34.0361H1471.36V31.5869H1475.37ZM1480.21 31.5869V34.0361H1476.21V31.5869H1480.21ZM1470.52 28.1768V30.626H1466.51V28.1768H1470.52ZM1480.21 28.1768V30.626H1476.2V28.1768H1480.21ZM1480.21 24.7617V27.2139H1476.2V24.7617H1480.21Z" fill="white"/>
+</svg>

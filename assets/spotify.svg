@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="1388 13 39 39"><defs>
+<linearGradient id="paint0_linear_521_2583" x1="274.687" y1="9.08887" x2="257.288" y2="65.7808" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+<stop offset="0.788097" stop-color="#576E84"/>
+</linearGradient>
+<linearGradient id="paint1_linear_521_2583" x1="1608.43" y1="17.9483" x2="1582.3" y2="51.9229" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint2_linear_521_2583" x1="1603.48" y1="22.0587" x2="1581.65" y2="40.8474" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint3_linear_521_2583" x1="1672.62" y1="18.1571" x2="1644.65" y2="54.5379" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint4_linear_521_2583" x1="1672.62" y1="18.1571" x2="1644.65" y2="54.5379" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint5_linear_521_2583" x1="556.95" y1="24.3048" x2="531.845" y2="72.3251" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint6_linear_521_2583" x1="675.581" y1="24.3048" x2="648.659" y2="69.3644" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+</linearGradient>
+<linearGradient id="paint7_linear_521_2583" x1="843.56" y1="24.3048" x2="824.454" y2="78.7439" gradientUnits="userSpaceOnUse">
+<stop stop-color="white"/>
+</linearGradient>
+</defs>
+<path d="M1407.89 15C1417.25 15.0002 1424.84 22.5886 1424.84 31.9482C1424.84 41.3077 1417.25 48.8953 1407.89 48.8955C1398.53 48.8955 1390.95 41.3078 1390.95 31.9482C1390.95 22.5885 1398.53 15 1407.89 15ZM1407.89 16.4648C1399.34 16.4648 1392.41 23.397 1392.41 31.9482C1392.41 40.4993 1399.34 47.4307 1407.89 47.4307C1416.44 47.4304 1423.38 40.4991 1423.38 31.9482C1423.38 23.3972 1416.44 16.4651 1407.89 16.4648ZM1399.24 35.9219C1405.42 34.5107 1410.72 35.1185 1414.99 37.7305C1415.47 38.0229 1415.62 38.6447 1415.33 39.1211C1415.03 39.597 1414.41 39.748 1413.94 39.4561C1410.13 37.1306 1405.34 36.6041 1399.69 37.8936C1399.15 38.0175 1398.61 37.676 1398.48 37.1318C1398.36 36.5878 1398.7 36.0458 1399.24 35.9219ZM1398.68 30.8135C1404.57 29.0267 1411.89 29.8921 1416.89 32.9678C1417.49 33.3336 1417.68 34.1114 1417.31 34.7051C1416.94 35.2999 1416.17 35.488 1415.57 35.1221C1411.21 32.4431 1404.57 31.6676 1399.41 33.2324C1398.74 33.4341 1398.04 33.057 1397.84 32.3896C1397.63 31.7211 1398.01 31.0168 1398.68 30.8135ZM1397.76 25.3301C1403.49 23.5913 1413.01 23.9273 1419.03 27.499C1419.75 27.9267 1419.99 28.8584 1419.56 29.5781C1419.13 30.2987 1418.2 30.5362 1417.48 30.1084H1417.48C1412.25 27.0044 1403.63 26.718 1398.64 28.2324C1397.84 28.4754 1396.99 28.0237 1396.75 27.2227C1396.51 26.4211 1396.96 25.5738 1397.76 25.3301Z" fill="white"/>
+</svg>
