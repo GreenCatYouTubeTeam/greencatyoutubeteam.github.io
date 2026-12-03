@@ -638,215 +638,110 @@ summary {
     display: none;
 }
 
-@media (max-width:1400px) {
-    .nav .wrap {
-        gap: 25px;
-    }
-
-    .links {
-        gap: 20px;
-        font-size: 17px;
-    }
-
-    .social {
-        gap: 12px;
-    }
-
-    .social img {
-        width: 30px;
-        height: 30px;
-    }
-
-    .social a:first-child img {
-        width: 36px;
-    }
+/* Responsive layout */
+.feature iframe {
+    grid-column: 1 / -1;
+    display: block;
+    width: 100%;
+    min-width: 0;
+    max-width: 100%;
+    border: 0;
 }
+.grid > *, .footer-layout > *, .footer-columns > *, .yearrow > * { min-width: 0; }
 
-@media (max-width:1050px) {
-    .wrap {
-        width: calc(100% - 48px);
-    }
-
-    .nav .wrap {
-        flex-wrap: wrap;
-        gap: 10px 22px;
-        padding: 8px 0;
-    }
-
-    .links {
-        flex-wrap: wrap;
-        gap: 8px 18px;
-    }
-
-    .album {
-        grid-column: span 6;
-    }
-
-    .timeline {
-        grid-column: 1/13;
-    }
-
-    .aside {
-        display: none;
-    }
-
-    .footer-left {
-        grid-column: 1/7;
-    }
-
-    .newsletter {
-        grid-column: 7/13;
-    }
-
-    .footer-columns {
-        grid-template-columns: 1fr;
-    }
-
-    .newsletter h2 {
-        font-size: 28px;
-    }
-
-    .site-footer small {
-        margin-top: 40px;
-    }
+@media (max-width: 1600px) {
+    .nav .wrap { gap: 25px; }
+    .links { gap: 20px; font-size: 17px; }
+    .social { gap: 12px; }
+    .social img { width: 30px; height: 30px; }
+    .social a:first-child img { width: 36px; }
+    .footer-columns { grid-template-columns: 1fr; }
 }
-
-@media (max-width:650px) {
-    .wrap {
-        width: calc(100% - 32px);
-    }
-
-    .nav .wrap {
-        padding: 12px 0;
-        align-items: flex-start;
-        gap: 5px 12px;
-    }
-
-    .logo {
-        font-size: 34px;
-        width: 44px;
-    }
-
-    .links {
-        font-size: 14px;
-        gap: 0 12px;
-    }
-
-    .hero {
-        padding: 45px 0;
-        min-height: 300px;
-    }
-
-    .hero .intro {
-        grid-column: 1/13;
-    }
-
-    .hero .num {
-        display: none;
-    }
-
-    .hero p {
-        font-size: 17px;
-    }
-
-    .section {
-        padding: 40px 0;
-    }
-
-    .album {
-        grid-column: span 12;
-    }
-
-    .feature {
-        padding: 16px;
-    }
-
-    .feature img,
-    .feature .info {
-        grid-column: span 12;
-    }
-
-    .feature .info {
-        padding: 0;
-    }
-
-    .yearrow {
-        grid-template-columns: 1fr;
-        gap: 8px;
-    }
-
-    .year {
-        font-size: 32px;
-    }
-
-    .links a {
-        padding: 9px 0;
-    }
-
-    .links a:after {
-        bottom: 3px;
-    }
-
-    .social {
-        width: 100%;
-        margin: 0;
-        justify-content: space-between;
-        padding: 4px 0;
-    }
-
-    .footer-left,
-    .newsletter {
-        grid-column: 1/13;
-    }
-
-    .footer-columns {
-        grid-template-columns: 1fr 1fr;
-    }
-
-    .site-footer .brand {
-        font-size: 36px;
-    }
-
-    .site-footer {
-        padding-top: 25px;
-        border-top-width: 20px;
-    }
-
-    .footer-icons {
-        gap: 6px;
-    }
-
-    .footer-icons img {
-        width: 27px;
-        height: 27px;
-    }
-
-    .footer-columns>div>a {
-        font-size: 13px;
-    }
-
-    .site-footer small {
-        margin-top: 20px;
-    }
-
-    .newsletter {
-        margin-top: 25px;
-    }
-
-    .home-hero h2 {
-        max-width: 100%;
-        margin-top: 14px;
-    }
-
-    .home-links a {
-        grid-column: span 12;
-    }
-
-    .brand-heading {
-        margin-bottom: 24px;
-    }
-
-    .home {
-        background-size: auto 350px;
-    }
+@media (max-width: 1200px) {
+    .wrap { width: calc(100% - 48px); }
+    .nav .wrap { flex-wrap: wrap; gap: 10px 22px; padding: 8px 0; }
+    .links { flex-wrap: wrap; gap: 8px 18px; }
+    .album { grid-column: span 6; }
+    .timeline { grid-column: 1 / -1; }
+    .aside { display: none; }
+    .footer-left { grid-column: 1 / 7; }
+    .newsletter { grid-column: 7 / 13; }
+    .newsletter h2 { font-size: 28px; }
+    .site-footer small { margin-top: 40px; }
+    .feature .info { padding: 0 0 0 12px; }
+    .feature h2 { overflow-wrap: anywhere; }
+    .hero .intro { grid-column: 1 / 11; }
+}
+@media (max-width: 900px) {
+    .nav { position: static; }
+    .nav .wrap { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 8px 16px; align-items: center; }
+    .social { grid-column: 1 / -1; margin: 0; justify-content: center; flex-wrap: wrap; gap: 8px 20px; }
+    .social a { min-height: 44px; min-width: 44px; }
+    .links { justify-content: flex-end; }
+    .links a { padding: 9px 0; }
+    .links a:after { bottom: 3px; }
+    .hero { min-height: 340px; padding: 48px 0; background-image: linear-gradient(90deg, #101416ed, #10141680), linear-gradient(0deg, var(--bg), transparent 65%), var(--page-bg); background-position: center, center, right center; }
+    .hero .intro { grid-column: 1 / -1; }
+    .hero .num { display: none; }
+    .hero h1 { font-size: clamp(32px, 6.5vw, 62px); overflow-wrap: anywhere; }
+    .hero p { font-size: 18px; }
+    .home { background: none; }
+    .home-hero { min-height: 340px; display: flex; align-items: center; background: linear-gradient(90deg, #101416e8, #10141666), linear-gradient(0deg, var(--bg), transparent 65%), var(--page-bg) right center / cover no-repeat; }
+    .home-hero .wrap { margin: auto; }
+    .home-hero h1 { font-size: clamp(42px, 9vw, 90px); overflow-wrap: anywhere; }
+    .home-hero h2 { max-width: 100%; font-size: clamp(23px, 4vw, 38px); }
+    .home-links a { padding: 20px; font-size: 20px; }
+    .feature img, .feature .info { grid-column: 1 / -1; }
+    .feature img { max-width: 420px; justify-self: center; }
+    .feature .info { padding: 0; }
+    .feature h2 { font-size: clamp(25px, 5vw, 42px); }
+    .footer-left, .newsletter { grid-column: 1 / -1; }
+    .footer-columns { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .site-footer { min-height: 0; }
+    .newsletter { margin-top: 16px; }
+    .footer-columns > div > a { display: flex; align-items: baseline; gap: 8px; }
+    .contact-symbol { flex: 0 0 auto; }
+    .contact-text { min-width: 0; overflow-wrap: anywhere; }
+    .footer-icons { flex-wrap: wrap; }
+}
+@media (max-width: 650px) {
+    .wrap { width: calc(100% - 32px); }
+    .grid, .footer-layout { gap: 16px; }
+    .nav .wrap { grid-template-columns: 1fr; gap: 4px; justify-items: center; padding: 10px 0; }
+    .logo { width: 54px; min-height: 36px; }
+    .links { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 8px; font-size: 15px; text-align: center; }
+    .links a { justify-self: center; padding: 10px 0; }
+    .social { width: 100%; gap: 0; justify-content: space-between; padding: 2px 0; }
+    .social img { width: 28px; height: 28px; }
+    .social a:first-child img { width: 34px; }
+    .hero { min-height: 280px; padding: 38px 0; }
+    .hero h1 { font-size: clamp(30px, 8.1vw, 48px); margin: 14px 0; line-height: 1.08; }
+    .hero p { font-size: 16px; margin-bottom: 0; }
+    .eyebrow { font-size: 11px; letter-spacing: .12em; }
+    .home-hero { min-height: 290px; padding: 42px 0; }
+    .home-hero h1 { font-size: clamp(40px, 10vw, 64px); }
+    .home-hero h2 { font-size: clamp(21px, 5.3vw, 32px); line-height: 1.16; margin: 14px 0 10px; }
+    .section { padding: 34px 0; }
+    .section h2 { font-size: clamp(23px, 6vw, 32px); overflow-wrap: anywhere; }
+    .album, .home-links a { grid-column: 1 / -1; }
+    .album, .feature { padding: 16px; }
+    .feature { gap: 16px; }
+    .album h3, .yearrow h3, .news-item h3 { font-size: 22px; overflow-wrap: anywhere; }
+    .yearrow { grid-template-columns: 1fr; gap: 8px; padding: 22px 0; scroll-margin-top: 12px; }
+    .year { font-size: 32px; }
+    .filters { gap: 8px; }
+    .filters label { padding: 9px 12px; font-size: 14px; }
+    .btn { max-width: 100%; white-space: normal; }
+    .note { padding: 12px 16px; }
+    .site-footer { padding: 25px 0 18px; border-top-width: 20px; }
+    .site-footer .brand { font-size: 36px; }
+    .brand-heading { margin-bottom: 24px; }
+    .footer-columns { grid-template-columns: 1fr; gap: 16px; }
+    .footer-icons { gap: 12px; }
+    .footer-icons img { width: 32px; height: 32px; }
+    .footer-columns > div > a { font-size: 15px; }
+    .newsletter h2 { margin: 0 0 18px; font-size: 27px; }
+    .subscribe { gap: 14px; }
+    .subscribe input { height: 52px; }
+    .site-footer small { margin-top: 20px; font-size: 12px; }
 }
